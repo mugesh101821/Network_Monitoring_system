@@ -1,6 +1,8 @@
 ﻿import axios from 'axios';
 
-const api = axios.create({ baseURL: '/api' });
+const BASE_URL = import.meta.env.VITE_API_URL || '/api';
+
+const api = axios.create({ baseURL: BASE_URL });
 
 export const getDevices = () => api.get('/devices').then(r => r.data);
 export const getDevice = (id) => api.get(`/devices/${id}`).then(r => r.data);

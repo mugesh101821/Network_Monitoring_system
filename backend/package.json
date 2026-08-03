@@ -5,10 +5,14 @@
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^16.6.1",
     "express": "^4.22.2",
-    "mysql2": "^3.23.2"
+    "mysql2": "^3.23.2",
+    "socket.io": "^4.8.3"
   }
 }
